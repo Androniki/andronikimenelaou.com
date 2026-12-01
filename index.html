@@ -91,7 +91,7 @@
   /* hero */
   .hero { display: grid; grid-template-columns: minmax(0, 1.2fr) minmax(0, 0.8fr); gap: 3rem; align-items: center; padding-block: 3.5rem 2rem; }
   .hero .tag { font-size: 1.2rem; font-weight: 600; color: var(--brand-a); margin-top: 0.7rem; letter-spacing: 0.01em; }
-  .hero .lead { font-family: var(--serif); font-size: clamp(1.3rem, 2.2vw, 1.6rem); line-height: 1.3; color: var(--fg); margin: 1.1rem 0 0; max-width: 34rem; }
+  .hero .lead { font-family: var(--serif); font-size: clamp(1.3rem, 2.2vw, 1.6rem); line-height: 1.3; color: var(--fg); margin: 1.1rem 0 0; max-width: 36rem; text-wrap: balance; }
   .hero .sublead { font-size: 1.05rem; font-weight: 600; color: var(--brand-a); margin: 0.6rem 0 0; max-width: 34rem; line-height: 1.45; }
   .hero .cred { display: flex; flex-wrap: wrap; gap: 0.35rem 0; margin: 0.9rem 0 0; font-size: 0.82rem; font-weight: 500; color: var(--muted); max-width: 40rem; }
   .hero .cred span:not(:last-child)::after { content: "·"; margin: 0 0.4rem; color: var(--muted); }
@@ -110,6 +110,13 @@
   .quote figcaption { display: grid; gap: 0.1rem; font-size: 0.85rem; color: var(--muted); }
   .quote figcaption b { color: var(--fg); font-weight: 600; font-size: 0.92rem; }
   @media (max-width: 820px) { .quotes { grid-template-columns: 1fr; } }
+  .ftag { justify-self: start; font-size: 0.75rem; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: var(--brand-a); }
+  nav.top .links a { display: inline-flex; align-items: center; min-height: 44px; padding: 0 0.15rem; }
+  footer a { display: inline-flex; align-items: center; min-height: 44px; padding: 0 0.2rem; }
+  .badge { font-size: 0.78rem !important; }
+  .poster .k { font-size: 0.74rem !important; background: rgba(0,0,0,0.5) !important; }
+  .poster .shade { background: linear-gradient(180deg, rgba(0,0,0,0.25) 0%, rgba(0,0,0,0) 35%, rgba(0,0,0,0.7) 100%) !important; }
+  .hero .ctas .btn svg { width: 16px; height: 16px; }
   .help { margin-top: 1.8rem; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; }
   .help .card { display: grid; gap: 0.5rem; align-content: start; }
   .help h3 { font-family: var(--serif); font-size: 1.35rem; font-weight: 500; letter-spacing: -0.01em; }
@@ -217,7 +224,11 @@
   @media (max-width: 1000px) { .grid2 { grid-template-columns: repeat(2, minmax(0, 1fr)); } .feat { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
   @media (max-width: 820px) {
     .hero { grid-template-columns: 1fr; gap: 2rem; padding-block: 2rem 1rem; }
-    .photo { max-width: 22rem; transform: none; }
+    .photo { max-width: 9.5rem; transform: none; order: -1; border-radius: 50%; }
+    nav.top { flex-wrap: nowrap; flex-direction: column; align-items: flex-start; gap: 0; }
+    nav.top .links { flex-wrap: nowrap; overflow-x: auto; max-width: 100%; gap: 1.1rem; scrollbar-width: none; -webkit-overflow-scrolling: touch; }
+    nav.top .links::-webkit-scrollbar { display: none; }
+    nav.top .links a { white-space: nowrap; }
     .hero .ctas .row { grid-template-columns: 1fr; }
     .pills { grid-template-columns: repeat(2, minmax(0, 1fr)); }
     .grid3, .grid2, .stages { grid-template-columns: 1fr; }
@@ -251,15 +262,12 @@
       <p class="lead">No AI without a business goal. No goal without a number.</p>
       <p class="sublead">AI for banking, insurance and lending, built on data beyond the balance sheet.</p>
       <p class="cred"><span>DPhil in Statistics, Oxford</span><span>ING Bank</span><span>Co-founder, Katana Labs</span><span>Spoken at Sibos and the UN</span></p>
-      <p class="bio">An AI and data leader, trained as a statistician, with two decades of building data and AI in human genetics research, banking and fintech, and agriculture. I sit where data, product and the business meet, find the patterns that connect the data to the business opportunity, and turn them into decisions and revenue. Data gives you the gift and the permission to enter the worlds of various domains. I took that permission every time. Big fan of the triangle of business impact, product and data. I advise boards and leadership teams on AI and data. Currently riding the AI wave, with both hands on the board.</p>
+      <p class="bio">An AI and data leader, trained as a statistician, with two decades of building data and AI in human genetics research, banking and fintech, and agriculture. I sit where data, product and the business meet, find the patterns that connect the data to the business opportunity, and turn them into decisions and revenue. Data gives you the gift and the permission to enter the worlds of various domains. I took that permission every time. Big fan of the triangle of business impact, product and data. Currently riding the AI wave, with both hands on the board.</p>
       <div class="ctas">
-        <a class="btn primary" href="https://www.linkedin.com/in/androniki-menelaou-7994aa60" target="_blank" rel="noopener">
-          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.45 20.45h-3.55v-5.57c0-1.33-.03-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.36V9h3.41v1.56h.05c.47-.9 1.63-1.85 3.36-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.72v20.56C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.72V1.72C24 .77 23.2 0 22.22 0z"/></svg>
-          Connect on LinkedIn
-        </a>
+        <a class="btn primary" id="reach-out" href="https://tally.so/r/6D2DOo" target="_blank" rel="noopener">Reach out</a>
         <div class="row">
+          <a class="btn" href="https://www.linkedin.com/in/androniki-menelaou-7994aa60" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.45 20.45h-3.55v-5.57c0-1.33-.03-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.36V9h3.41v1.56h.05c.47-.9 1.63-1.85 3.36-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.72v20.56C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.72V1.72C24 .77 23.2 0 22.22 0z"/></svg> LinkedIn</a>
           <a class="btn" href="https://andronikimenelaou.substack.com/" target="_blank" rel="noopener">Read my Substack</a>
-          <a class="btn" id="reach-out" href="https://tally.so/r/6D2DOo" target="_blank" rel="noopener">Reach out</a>
         </div>
       </div>
     </div>
@@ -275,7 +283,7 @@
       <div class="card"><h3>AI use-case prioritisation and ROI</h3><p>Many AI ideas, few that move the P&amp;L. Prioritisation and value frameworks a leadership team can adopt and run: which use cases to build, the leading indicators that show they are working long before revenue lands, and clear criteria to stop the rest early.</p></div>
       <div class="card"><h3>Data foundations and AI platforms</h3><p>AI is only as good as the data underneath it. Foundations first: one shared view of the data, quality that is measured, then an intelligence layer on top that products can use. Built in a bank (ING, five countries), a lender (Apollo Agriculture) and an agritech (Plantix).</p></div>
       <div class="card"><h3>Pilot to production: adoption and governance</h3><p>A strategy is only worth the plan a team can run. Turning it into that plan, bringing the people along, and putting the governance in place so it can go live. Katana went from an idea inside ING to its own company, and a generative AI sales assistant went from idea to production in the US.</p></div>
-      <div class="card"><h3>AI for credit, risk and insurance</h3><p>Bond pricing for investors at ING, credit scoring on alternative data for farmers no bank had ever scored, AI for crop insurance claims, and data pilots with insurers, reinsurers and lenders in 15 countries.</p></div>
+      <div class="card"><h3>AI for credit, risk and insurance</h3><p>Pricing risk is a data problem first. Bond pricing for investors at ING, credit scoring on alternative data for farmers no bank had ever scored, AI for crop insurance claims, and data pilots with insurers, reinsurers and lenders in 15 countries.</p></div>
     </div>
     <p class="help-close">A few advisory and board conversations a year, alongside the role at Plantix. <a href="https://tally.so/r/6D2DOo" target="_blank" rel="noopener">Reach out</a>.</p>
   </section>
@@ -299,6 +307,7 @@
       <div class="tl">
         <div class="when"><b>October 2018</b><span>Amsterdam, Netherlands</span></div>
         <div class="what">
+          <span class="ftag">Featured talk, with video</span>
           <h3>Beyond banking: unlocking value for bond investors with AI</h3>
           <div class="ev">World Summit AI, on stage with ING's Global Head of Credit Trading</div>
           <p>The business case for AI in bond markets: the problem, the data, and the model that later became a company.</p>
@@ -372,7 +381,7 @@
 
   <section id="writing">
     <h2>Androniki's AI Dispatch</h2>
-    <p class="sub">My Substack. What happens between the strategy slide and something actually shipping. Every example comes from a place I actually worked.</p>
+    <p class="sub">My Substack, on what happens between the strategy slide and something actually shipping. Every example comes from a place I worked.</p>
     <!-- SUBSTACK:START -->
     <div class="grid2">
       <a class="card tcard" href="https://andronikimenelaou.substack.com/p/most-pilots-end-in-a-shrug" target="_blank" rel="noopener" style="text-decoration:none">
@@ -401,10 +410,10 @@
   <section id="elsewhere">
     <h2>Featured in</h2>
     <div class="feat">
-      <a class="pill" href="https://productmatters.io/success-stories/client-success-%c2%b7-plantix/" target="_blank" rel="noopener">Product Matters<small>Interview: building a data product from zero, 2025</small><span class="go">Read ↗</span></a>
+      <a class="pill" href="https://www.finextra.com/newsarticle/34354/ai-and-enhancing-the-human-element-in-financial-services" target="_blank" rel="noopener">Finextra<small>AI and the human element in financial services, 2019</small><span class="go">Read ↗</span></a>
       <a class="pill" href="https://ing.com/news/2020/07/katana-named-innovator-2019.html" target="_blank" rel="noopener">ING Newsroom<small>Katana named Global Finance Innovator 2019</small><span class="go">Read ↗</span></a>
       <a class="pill" href="https://medium.com/wbaa/disentangling-the-bond-universe-with-katana-lens-4bd271fe97c2" target="_blank" rel="noopener">ING Advanced Analytics<small>Katana Lens at Sibos, 2019</small><span class="go">Read ↗</span></a>
-      <a class="pill" href="https://www.finextra.com/newsarticle/34354/ai-and-enhancing-the-human-element-in-financial-services" target="_blank" rel="noopener">Finextra<small>AI and the human element in financial services, 2019</small><span class="go">Read ↗</span></a>
+      <a class="pill" href="https://productmatters.io/success-stories/client-success-%c2%b7-plantix/" target="_blank" rel="noopener">Product Matters<small>Interview: building a data product from zero, 2025</small><span class="go">Read ↗</span></a>
       <a class="pill" href="https://www.greekwomeninstem.com/symposia/archive/she-stems-symposium-2024-2" target="_blank" rel="noopener">Greek Women in STEM<small>She STEMs Symposium speaker page, 2024</small><span class="go">Read ↗</span></a>
     </div>
   </section>
