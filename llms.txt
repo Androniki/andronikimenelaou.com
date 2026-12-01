@@ -1,0 +1,18 @@
+# Androniki Menelaou
+
+> Androniki Menelaou is Director of AI, Data & Sciences at Plantix, part of HELM AG, and advises boards and leadership teams on AI and data strategy. She holds a DPhil in Statistics from the University of Oxford and is based in Nicosia, Cyprus.
+
+## About
+
+- Role: Director of AI, Data & Sciences at Plantix (HELM AG), Berlin, since 2026. Leads machine learning, data engineering, analytics and agronomy.
+- Advisory: Director, AI & Data Strategy Consultant at Cornaro Labs, since 2025.
+- Previously: Head of Data Products at Plantix (2024 to 2026); Head of Data Science at Apollo Agriculture, Kenya (2022 to 2024); Co-founder and COO of Katana Labs, London (2020 to 2021); Data Scientist, then AI Product Manager at ING Bank, Amsterdam (2014 to 2020).
+- Education: DPhil in Statistics, University of Oxford (2008 to 2012), human genetics and Bayesian statistics.
+- Writes Androniki's AI Dispatch on Substack: https://andronikimenelaou.substack.com/
+- Speaks on AI in business: Munich Re, HELM, Syngenta, She STEMs, UNICRI and OPCW at the UN in The Hague, Sibos, World AI Summit.
+
+## Links
+
+- [Home](https://andronikimenelaou.com/): the full profile, experience, talks and writing
+- [Substack](https://andronikimenelaou.substack.com/)
+- [Cornaro Labs](https://www.cornarolabs.xyz/#about-us)

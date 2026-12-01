@@ -1,0 +1,417 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Androniki Menelaou | AI and data strategy, Director of AI at Plantix</title>
+<meta name="description" content="Androniki Menelaou, Director of AI, Data &amp; Sciences at Plantix (HELM AG). Advises boards and leadership teams on AI and data strategy. Oxford DPhil. Nicosia, Cyprus.">
+<link rel="canonical" href="https://andronikimenelaou.com/">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="theme-color" content="#0F766E">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<meta property="og:type" content="profile">
+<meta property="og:site_name" content="Androniki Menelaou">
+<meta property="og:title" content="Androniki Menelaou">
+<meta property="og:description" content="Androniki Menelaou, Director of AI, Data &amp; Sciences at Plantix (HELM AG). Advises boards and leadership teams on AI and data strategy. Oxford DPhil. Nicosia, Cyprus.">
+<meta property="og:url" content="https://andronikimenelaou.com/">
+<meta property="og:image" content="https://andronikimenelaou.com/assets/og-image.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Androniki Menelaou, #FindThePatterns">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Androniki Menelaou">
+<meta name="twitter:description" content="Androniki Menelaou, Director of AI, Data &amp; Sciences at Plantix (HELM AG). Advises boards and leadership teams on AI and data strategy. Oxford DPhil. Nicosia, Cyprus.">
+<meta name="twitter:image" content="https://andronikimenelaou.com/assets/og-image.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap">
+<style>
+  /* Layout: light, airy, single 72rem column of rounded white cards on a soft gradient; photo-first hero; poster-style thumbnails for talks and posts. */
+  :root {
+    --bg-a: #FFFFFF; --bg-b: #EEF6F2; --bg-c: #F3F0FA;
+    --bg: #F7FAF8;
+    --card: #FFFFFF;
+    --card-2: #F3F7F5;
+    --fg: #16211C;
+    --fg-2: #4B5955;
+    --muted: #7C8A85;
+    --line: #E3EAE6;
+    --brand-a: #0F766E; --brand-b: #4D9F3C;
+    --dark: #16211C; --dark-ink: #FFFFFF;
+    --pill: #EAF4EE;
+    --shadow: 0 1px 2px rgba(22,33,28,0.04), 0 8px 24px rgba(22,33,28,0.06);
+    --font: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --bg-a: #111A16; --bg-b: #0E1A15; --bg-c: #141A22; --bg: #0F1613;
+      --card: #18221E; --card-2: #1F2B26; --fg: #F2F5F3; --fg-2: #C2CCC7; --muted: #8C9994; --line: #2A3632;
+      --brand-a: #5EEAD4; --brand-b: #A3E635; --dark: #F2F5F3; --dark-ink: #111A16; --pill: #1F2B26;
+      --shadow: 0 1px 2px rgba(0,0,0,0.3), 0 8px 24px rgba(0,0,0,0.35);
+      color-scheme: dark;
+    }
+  }
+  :root[data-theme="dark"] {
+    --bg-a: #111A16; --bg-b: #0E1A15; --bg-c: #141A22; --bg: #0F1613;
+    --card: #18221E; --card-2: #1F2B26; --fg: #F2F5F3; --fg-2: #C2CCC7; --muted: #8C9994; --line: #2A3632;
+    --brand-a: #5EEAD4; --brand-b: #A3E635; --dark: #F2F5F3; --dark-ink: #111A16; --pill: #1F2B26;
+    --shadow: 0 1px 2px rgba(0,0,0,0.3), 0 8px 24px rgba(0,0,0,0.35);
+    color-scheme: dark;
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: var(--font); color: var(--fg); font-size: 16px; line-height: 1.6; background: var(--bg); background-image: linear-gradient(180deg, var(--bg-a) 0%, var(--bg-b) 40%, var(--bg-c) 100%); background-attachment: scroll; padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); padding-block: 0 3rem; -webkit-font-smoothing: antialiased; }
+  a { color: inherit; }
+  a:focus-visible, button:focus-visible { outline: 3px solid var(--brand-a); outline-offset: 3px; border-radius: 12px; }
+  .wrap { max-width: 72rem; margin: 0 auto; }
+  h1, h2, h3 { margin: 0; line-height: 1.15; letter-spacing: -0.02em; text-wrap: balance; }
+  h1 { font-size: clamp(2.6rem, 6vw, 4.4rem); font-weight: 800; letter-spacing: -0.035em; line-height: 1; }
+  .grad { background: linear-gradient(90deg, var(--brand-a), var(--brand-b)); -webkit-background-clip: text; background-clip: text; color: transparent; }
+  h2 { font-size: clamp(1.7rem, 3vw, 2.3rem); font-weight: 800; text-align: center; }
+  h3 { font-size: 1.1rem; font-weight: 700; }
+  p { margin: 0; }
+  .sub { text-align: center; color: var(--fg-2); max-width: 40rem; margin: 0.6rem auto 0; }
+  .muted { color: var(--muted); }
+  section { padding-block: 3.5rem 0; }
+  .btn { display: inline-flex; align-items: center; justify-content: center; gap: 0.5rem; padding: 0.8rem 1.25rem; border-radius: 12px; font-weight: 600; font-size: 0.95rem; text-decoration: none; border: 1px solid var(--line); background: var(--card); color: var(--fg); box-shadow: var(--shadow); cursor: pointer; font-family: var(--font); }
+  .btn:hover { border-color: var(--fg-2); }
+  .btn.primary { background: var(--dark); color: var(--dark-ink); border-color: var(--dark); }
+  .btn.primary:hover { opacity: 0.92; }
+  .btn svg { width: 16px; height: 16px; }
+
+  /* nav */
+  nav.top { display: flex; align-items: center; justify-content: space-between; gap: 1rem; flex-wrap: wrap; padding-block: 1.2rem 0.4rem; font-size: 0.92rem; }
+  nav.top .name { font-weight: 800; letter-spacing: -0.02em; text-decoration: none; }
+  nav.top .links { display: flex; gap: 1.2rem; flex-wrap: wrap; }
+  nav.top .links a { text-decoration: none; color: var(--fg-2); font-weight: 500; }
+  nav.top .links a:hover { color: var(--fg); }
+
+  /* hero */
+  .hero { display: grid; grid-template-columns: minmax(0, 1.2fr) minmax(0, 0.8fr); gap: 3rem; align-items: center; padding-block: 3.5rem 2rem; }
+  .hero .tag { font-size: 1.35rem; font-weight: 600; color: var(--fg-2); margin-top: 0.6rem; }
+  .hero .bio { margin-top: 1.2rem; max-width: 36rem; color: var(--fg-2); font-size: 1.02rem; }
+  .hero .ctas { display: grid; gap: 0.7rem; margin-top: 1.6rem; max-width: 30rem; }
+  .hero .ctas .row { display: grid; grid-template-columns: 1fr 1fr; gap: 0.7rem; }
+  .photo { position: relative; aspect-ratio: 1; max-width: 100%; border-radius: 28px; overflow: hidden; box-shadow: var(--shadow); background: var(--card-2); transform: rotate(1.5deg); }
+  .photo img { width: 100%; height: 100%; object-fit: cover; display: block; }
+  .photo .chip { position: absolute; left: 14px; bottom: 14px; background: var(--card); color: var(--fg); padding: 0.4rem 0.7rem; border-radius: 999px; font-size: 0.8rem; font-weight: 600; box-shadow: var(--shadow); }
+
+  /* cards */
+  .card { background: var(--card); border: 1px solid var(--line); border-radius: 16px; box-shadow: var(--shadow); padding: 1.25rem 1.4rem; min-width: 0; }
+  .stack { display: grid; gap: 0.8rem; margin-top: 1.8rem; }
+  .exp { display: flex; justify-content: space-between; gap: 1rem; align-items: flex-start; flex-wrap: wrap; }
+  .exp .l { display: grid; gap: 0.2rem; min-width: 0; flex: 1 1 24rem; }
+  .exp .t { font-weight: 700; display: flex; align-items: center; gap: 0.6rem; flex-wrap: wrap; }
+  .exp .org { font-size: 0.9rem; font-weight: 600; color: var(--brand-a); }
+  .exp .org a { color: inherit; text-decoration: none; }
+  .exp .org a:hover { text-decoration: underline; text-underline-offset: 3px; }
+  .exp .d { color: var(--fg-2); font-size: 0.95rem; }
+  .exp .n { font-weight: 800; font-size: 1.2rem; letter-spacing: -0.02em; white-space: nowrap; color: var(--brand-a); }
+  .badge { font-size: 0.72rem; font-weight: 700; padding: 0.15rem 0.55rem; border-radius: 999px; background: var(--pill); color: var(--brand-a); letter-spacing: 0.02em; }
+
+  .pills { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 0.8rem; margin-top: 1.8rem; }
+  .pill { background: var(--card); border: 1px solid var(--line); border-radius: 14px; box-shadow: var(--shadow); padding: 1rem; text-align: center; font-weight: 600; font-size: 0.95rem; min-width: 0; }
+  .pill small { display: block; font-weight: 500; color: var(--muted); font-size: 0.75rem; margin-top: 0.15rem; }
+
+  .grid3 { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1rem; margin-top: 1.8rem; }
+  .grid2 { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 1rem; margin-top: 1.8rem; }
+  .grid2 .poster { font-size: 1.05rem; }
+  .poster { aspect-ratio: 16 / 9; border-radius: 12px; overflow: hidden; position: relative; display: flex; align-items: flex-end; padding: 1rem; color: #fff; font-weight: 800; font-size: 1.25rem; line-height: 1.1; letter-spacing: -0.02em; text-shadow: 0 1px 2px rgba(0,0,0,0.35); }
+  .poster.p1 { background: linear-gradient(135deg, #0F766E, #134E4A); }
+  .poster.p2 { background: linear-gradient(135deg, #B45309, #7C2D12); }
+  .poster.p3 { background: linear-gradient(135deg, #4D9F3C, #1F5A2E); }
+  .poster.p4 { background: linear-gradient(135deg, #1D4ED8, #1E1B4B); }
+  .poster.p5 { background: linear-gradient(135deg, #6D28D9, #312E81); }
+  .poster.p6 { background: linear-gradient(135deg, #0369A1, #0F2540); }
+  .poster.img { background-size: cover; background-position: center; }
+  .poster .k { position: absolute; top: 0.8rem; left: 0.8rem; font-size: 0.68rem; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; background: rgba(255,255,255,0.18); padding: 0.2rem 0.5rem; border-radius: 999px; text-shadow: none; }
+  .poster .shade { position: absolute; inset: 0; background: linear-gradient(180deg, rgba(0,0,0,0) 40%, rgba(0,0,0,0.55)); }
+  .poster span { position: relative; }
+  .tcard { display: grid; gap: 0.8rem; }
+  .tcard p { color: var(--fg-2); font-size: 0.94rem; }
+  .tcard .where { font-size: 0.8rem; color: var(--muted); font-weight: 500; }
+  .tcard .btn { justify-self: start; padding: 0.55rem 0.9rem; font-size: 0.88rem; }
+
+  .stages { list-style: none; margin: 1.2rem 0 0; padding: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0.6rem; }
+  .stages li { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 0.8rem 1rem; font-size: 0.92rem; display: grid; gap: 0.1rem; min-width: 0; }
+  .stages b { font-weight: 700; }
+  .stages small { color: var(--muted); }
+
+  .work .card { display: grid; gap: 0.5rem; }
+  .work .ic { width: 42px; height: 42px; border-radius: 12px; background: linear-gradient(135deg, var(--brand-a), var(--brand-b)); display: grid; place-items: center; color: #fff; font-weight: 800; font-size: 1rem; }
+  .work p { color: var(--fg-2); font-size: 0.94rem; }
+  .center { display: flex; justify-content: center; gap: 0.8rem; flex-wrap: wrap; margin-top: 1.6rem; }
+
+  .strip { display: flex; gap: 1rem; overflow-x: auto; padding: 1.8rem 0.2rem 0.6rem; scroll-snap-type: x mandatory; -webkit-overflow-scrolling: touch; }
+  .shot { flex: 0 0 auto; width: min(22rem, 78vw); margin: 0; scroll-snap-align: start; background: var(--card); border: 1px solid var(--line); border-radius: 16px; box-shadow: var(--shadow); padding: 0.6rem; }
+  .shot:nth-child(odd) { transform: rotate(-1.2deg); } .shot:nth-child(even) { transform: rotate(1deg); }
+  .shot img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; border-radius: 10px; display: block; }
+  .shot figcaption { font-size: 0.82rem; color: var(--muted); padding: 0.6rem 0.3rem 0.2rem; }
+  .tlist { list-style: none; margin: 1.8rem 0 0; padding: 0; display: grid; gap: 0.6rem; }
+  .tlist li { display: grid; grid-template-columns: 4.5rem minmax(0, 1fr); gap: 0.2rem 1rem; align-items: start; background: var(--card); border: 1px solid var(--line); border-radius: 14px; box-shadow: var(--shadow); padding: 0.9rem 1.2rem; min-width: 0; }
+  .tlist .y { font-weight: 800; color: var(--brand-a); font-size: 1.05rem; letter-spacing: -0.01em; padding-top: 0.05rem; }
+  .tlist .w { display: grid; gap: 0.15rem; font-size: 0.98rem; }
+  .tlist .w b { font-weight: 700; }
+  .tlist small { color: var(--muted); font-size: 0.88rem; }
+  .trow { display: flex; justify-content: space-between; align-items: center; gap: 0.6rem; flex-wrap: wrap; }
+  .tdate { font-size: 0.82rem; font-weight: 600; color: var(--muted); }
+  .tmeta { margin: 0; display: grid; grid-template-columns: 6.2rem minmax(0, 1fr); gap: 0.35rem 0.8rem; font-size: 0.93rem; }
+  .tmeta dt { color: var(--muted); font-weight: 600; font-size: 0.78rem; letter-spacing: 0.04em; text-transform: uppercase; padding-top: 0.15rem; }
+  .tmeta dd { margin: 0; color: var(--fg-2); min-width: 0; }
+  .miss { font-size: 0.82rem; color: #9A5B00; background: #FFF4DF; border-radius: 8px; padding: 0.45rem 0.7rem; }
+  /* Talks: a plain timeline list, no cards. Date and place on the left, title and one sentence on the right, hairline between rows. */
+  .timeline { margin-top: 1.8rem; border-top: 1px solid var(--line); }
+  .tl { display: grid; grid-template-columns: 11rem minmax(0, 1fr); gap: 0.3rem 2rem; padding: 1.35rem 0.2rem; border-bottom: 1px solid var(--line); }
+  .tl .when { display: grid; gap: 0.15rem; align-content: start; }
+  .tl .when b { font-weight: 800; font-size: 1.05rem; color: var(--brand-a); letter-spacing: -0.01em; }
+  .tl .when span { font-size: 0.88rem; color: var(--muted); }
+  .tl .what { display: grid; gap: 0.35rem; min-width: 0; }
+  .tl h3 { font-size: 1.15rem; margin: 0; }
+  .tl .ev { font-size: 0.88rem; font-weight: 600; color: var(--fg-2); }
+  .tl p { margin: 0; color: var(--fg-2); font-size: 0.97rem; max-width: 60rem; }
+  .tl .go { justify-self: start; font-size: 0.85rem; font-weight: 600; color: var(--brand-a); text-decoration: underline; text-underline-offset: 3px; }
+  .tl .miss { justify-self: start; font-size: 0.78rem; padding: 0.35rem 0.6rem; margin-top: 0.2rem; }
+  .feat { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 0.8rem; margin-top: 1.8rem; }
+  .feat .pill { text-decoration: none; display: grid; gap: 0.3rem; }
+  .feat .go { display: inline-block; margin-top: 0.3rem; font-size: 0.82rem; font-weight: 600; color: var(--brand-a); text-decoration: underline; text-underline-offset: 3px; }
+  .feat .pill:hover { border-color: var(--fg-2); }
+  .about .card { font-size: 1.02rem; color: var(--fg-2); max-width: 54rem; margin: 1.8rem auto 0; padding: 1.8rem 2rem; display: grid; gap: 1rem; }
+  .about .card b { color: var(--fg); }
+  .about .reach { font-size: 0.95rem; color: var(--muted); }
+  .about .reach a { color: var(--brand-a); text-decoration: underline; text-underline-offset: 3px; }
+
+  footer { margin-top: 3.5rem; border-top: 1px solid var(--line); padding-top: 1.6rem; display: flex; justify-content: space-between; gap: 1rem; flex-wrap: wrap; font-size: 0.9rem; color: var(--muted); }
+  .email, footer .email { display: flex; align-items: center; gap: 0.6rem; flex-wrap: wrap; }
+  footer code { font-family: var(--font); background: var(--card); border: 1px solid var(--line); padding: 0.35rem 0.6rem; border-radius: 8px; color: var(--fg); user-select: all; }
+  footer button { font-size: 0.82rem; padding: 0.4rem 0.7rem; }
+
+  @media (max-width: 1000px) { .grid2 { grid-template-columns: repeat(2, minmax(0, 1fr)); } .feat { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+  @media (max-width: 820px) {
+    .hero { grid-template-columns: 1fr; gap: 2rem; padding-block: 2rem 1rem; }
+    .photo { max-width: 22rem; transform: none; }
+    .hero .ctas .row { grid-template-columns: 1fr; }
+    .pills { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .grid3, .grid2, .stages { grid-template-columns: 1fr; }
+    .tl { grid-template-columns: 1fr; gap: 0.5rem; }
+    .tmeta { grid-template-columns: 1fr; }
+    .feat { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .tlist li { grid-template-columns: 3.4rem minmax(0, 1fr); }
+    section { padding-block: 2.6rem 0; }
+  }
+</style>
+</head>
+<body>
+
+<div class="wrap">
+  <nav class="top" aria-label="Sections">
+    <a class="name" href="#top">Androniki Menelaou</a>
+    <div class="links">
+      <a href="#experience">Experience</a>
+      <a href="#talks">Talks</a>
+      <a href="#writing">Writing</a>
+      <a href="#elsewhere">Featured in</a>
+      <a href="#about">About</a>
+    </div>
+  </nav>
+
+  <header class="hero" id="top">
+    <div>
+      <h1><span class="grad">Androniki Menelaou</span></h1>
+      <p class="tag">#FindThePatterns</p>
+      <p class="bio">A trained statistician, with two decades of building data and AI in human genetics research, banking and fintech, and agriculture. I sit where data, product and the business meet, find the patterns that connect the data to the business opportunity, and turn them into decisions and revenue. Data gives you the gift and the permission to enter the worlds of various domains. I took that permission every time. Big fan of the triangle of business impact, product and data. I advise boards and leadership teams on AI and data. Currently riding the AI wave, with both hands on the board.</p>
+      <div class="ctas">
+        <a class="btn primary" href="https://www.linkedin.com/search/results/all/?keywords=Androniki%20Menelaou" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.45 20.45h-3.55v-5.57c0-1.33-.03-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.36V9h3.41v1.56h.05c.47-.9 1.63-1.85 3.36-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.72v20.56C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.72V1.72C24 .77 23.2 0 22.22 0z"/></svg>
+          Connect on LinkedIn
+        </a>
+        <div class="row">
+          <a class="btn" href="https://andronikimenelaou.substack.com/" target="_blank" rel="noopener">Read my Substack</a>
+          <a class="btn" id="reach-out" href="https://forms.gle/REPLACE-WITH-YOUR-FORM" target="_blank" rel="noopener">Reach out</a>
+        </div>
+      </div>
+    </div>
+    <div class="photo">
+      <img src="assets/headshot.jpg" fetchpriority="high" alt="Androniki Menelaou" width="450" height="450">
+    </div>
+  </header>
+
+  <section id="experience">
+    <h2>Experience</h2>
+    <div class="stack">
+      <div class="card exp"><div class="l"><span class="t">Director of AI, Data &amp; Sciences <span class="badge">2026 to now</span></span><span class="org">Plantix (HELM AG) · Berlin, Germany</span><span class="d">Building the Plantix Intelligence Layer with ML, data and agronomy, which powers Plantix's products and the farmer app</span></div></div>
+      <div class="card exp"><div class="l"><span class="t">Director, AI &amp; Data Strategy Consultant <span class="badge">2025 to now</span></span><span class="org"><a href="https://www.cornarolabs.xyz/#about-us" target="_blank" rel="noopener">Cornaro Labs</a> · Nicosia, Cyprus</span><span class="d">AI and data strategy consulting for funded projects and the teams building them, alongside the Plantix role</span></div></div>
+      <div class="card exp"><div class="l"><span class="t">Head of Data Products <span class="badge">2024 to 2026</span></span><span class="org">Plantix · Berlin, Germany</span><span class="d">Building from 0 to 1 the Data Products vertical of Plantix</span></div></div>
+      <div class="card exp"><div class="l"><span class="t">Head of Data Science <span class="badge">2022 to 2024</span></span><span class="org">Apollo Agriculture · Nairobi, Kenya</span><span class="d">Credit scoring for small-holder farmers no bank had ever scored</span></div></div>
+      <div class="card exp"><div class="l"><span class="t">Co-founder &amp; COO <span class="badge">2020 to 2021</span></span><span class="org">Katana Labs · London, UK</span><span class="d">An AI product for bond investors that started inside a bank and became a company</span></div></div>
+      <div class="card exp"><div class="l"><span class="t">Data Scientist, then AI Product Manager <span class="badge">2014 to 2020</span></span><span class="org">ING Bank · Amsterdam, Netherlands</span><span class="d">Employee numero uno of a new analytics team, in the middle of ING's digital transformation; six years and nine countries later, a lot of lessons</span></div></div>
+      <div class="card exp"><div class="l"><span class="t">DPhil in Statistics <span class="badge">2008 to 2012</span></span><span class="org">University of Oxford · Oxford, UK</span><span class="d">Human genetics, Bayesian statistics and C++, to find all the mutations in 1000 human genomes for the first time ever</span></div></div>
+    </div>
+  </section>
+
+  <section id="talks">
+    <h2>Talks</h2>
+    <div class="timeline">
+      <div class="tl">
+        <div class="when"><b>September 2026</b><span>Prien am Chiemsee, Germany</span></div>
+        <div class="what">
+          <h3>How AI can process claims in crop insurance</h3>
+          <div class="ev">Munich Re client event</div>
+          <p>Using computer vision to assess crop damage from a farmer's phone photo: faster claims, fewer field visits, and a clearer line between what is insured and what is not.</p>
+        </div>
+      </div>
+      <div class="tl">
+        <div class="when"><b>September 2026</b><span>Pigeon Forge, Tennessee, USA</span></div>
+        <div class="what">
+          <h3>Putting an AI assistant in the hands of a sales force</h3>
+          <div class="ev">HELM Crop Solutions North America, National Sales Meeting</div>
+          <p>How to roll out a generative AI assistant to a field sales organisation: what it should answer, and how to measure adoption rather than demos.</p>
+        </div>
+      </div>
+      <div class="tl">
+        <div class="when"><b>November 2025</b><span>Hamburg, Germany</span></div>
+        <div class="what">
+          <h3>Data-based decision making for a management team</h3>
+          <div class="ev">HELM AG Global Management Meeting</div>
+          <p>How a global management team moves from opinion to evidence: which numbers to agree on, how to make them comparable across countries, and what leaders decide with them.</p>
+        </div>
+      </div>
+      <div class="tl">
+        <div class="when"><b>February 2025</b><span>Bangkok, Thailand</span></div>
+        <div class="what">
+          <h3>AI at the scale of millions of farmers</h3>
+          <div class="ev">Syngenta Innovation Accelerator, AMEA &amp; JANZ</div>
+          <p>What a digital transformation needs to reach millions of users: the strategy, the operating model and the culture first, and then the product that proves it, in this case an app that diagnoses crop problems for smallholder farmers.</p>
+        </div>
+      </div>
+      <div class="tl">
+        <div class="when"><b>September 2024</b><span>Thessaloniki, Greece</span></div>
+        <div class="what">
+          <h3>Careers across statistics, AI and industry</h3>
+          <div class="ev">She STEMs Symposium, Greek Women in STEM</div>
+          <p>What it takes to move between research, banking and agriculture with the same toolkit, and what changes at each step.</p>
+        </div>
+      </div>
+      </div>
+      <div class="tl">
+        <div class="when"><b>September 2019</b><span>London, UK</span></div>
+        <div class="what">
+          <h3>AI for bond investors</h3>
+          <div class="ev">Sibos</div>
+          <p>How machine learning helps investors choose among thousands of bonds: the data, the model, and how a bank took the tool to its clients.</p>
+          <a class="go" href="https://medium.com/wbaa/disentangling-the-bond-universe-with-katana-lens-4bd271fe97c2" target="_blank" rel="noopener">ING write-up ↗</a>
+        </div>
+      </div>
+      <div class="tl">
+        <div class="when"><b>November 2018</b><span>The Hague, Netherlands</span></div>
+        <div class="what">
+          <h3>Digitalisation and disarmament: the future is now, are we prepared for it?</h3>
+          <div class="ev">UNICRI Centre for AI and Robotics and OPCW panel, World Forum</div>
+          <p>What automation, data exchange and AI in industry mean for security and for the Chemical Weapons Convention, and how the same technologies can strengthen how the Convention is implemented.</p>
+        </div>
+      </div>
+      <div class="tl">
+        <div class="when"><b>October 2018</b><span>Amsterdam, Netherlands</span></div>
+        <div class="what">
+          <h3>Where AI creates value in finance</h3>
+          <div class="ev">World AI Summit</div>
+          <p>The business case for AI in bond markets: the problem, the data, and the model that later became a company.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="writing">
+    <h2>Androniki's AI Dispatch</h2>
+    <p class="sub">My Substack. What happens between the strategy slide and something actually shipping. Every example comes from a place I actually worked.</p>
+    <div class="grid2">
+      <a class="card tcard" href="https://andronikimenelaou.substack.com/p/most-pilots-end-in-a-shrug" target="_blank" rel="noopener" style="text-decoration:none">
+        <div class="poster img" style="background-image: url('assets/post-1.jpg')"><span class="shade"></span><span class="k">October 2026</span><span>Most pilots end in a shrug</span></div>
+        <p>We are in the era of AI stardust. Decide what you are measuring before you start (shocking, I know).</p>
+      </a>
+      <a class="card tcard" href="https://andronikimenelaou.substack.com/p/engineers-should-meet-their-users" target="_blank" rel="noopener" style="text-decoration:none">
+        <div class="poster img" style="background-image: url('assets/post-2.jpg')"><span class="shade"></span><span class="k">September 2026</span><span>Engineers should meet their users. Cowboys optional.</span></div>
+        <p>I was on a panel with a cowboy. Yes, you read that right.</p>
+      </a>
+      <a class="card tcard" href="https://andronikimenelaou.substack.com/p/two-lies-and-a-dinner-in-warsaw" target="_blank" rel="noopener" style="text-decoration:none">
+        <div class="poster img" style="background-image: url('assets/post-3.jpg')"><span class="shade"></span><span class="k">June 2026</span><span>Two lies and a dinner in Warsaw</span></div>
+        <p>Everyone was polite. Everyone nodded. And nothing moved, until a sponsor and a champion showed up. Both, or it doesn't happen.</p>
+      </a>
+      <a class="card tcard" href="https://andronikimenelaou.substack.com/p/the-discipline-we-stopped-practicing" target="_blank" rel="noopener" style="text-decoration:none">
+        <div class="poster img" style="background-image: url('assets/post-4.svg')"><span class="shade"></span><span class="k">May 2026</span><span>The discipline we stopped practicing</span></div>
+        <p>A class with Brian Ripley, and the unsexy habit that predates AI by a century.</p>
+      </a>
+    </div>
+    <div class="center">
+      <a class="btn primary" href="https://andronikimenelaou.substack.com/" target="_blank" rel="noopener">Read on Substack</a>
+    </div>
+  </section>
+
+  <section id="elsewhere">
+    <h2>Featured in</h2>
+    <div class="feat">
+      <a class="pill" href="https://productmatters.io/success-stories/client-success-%c2%b7-plantix/" target="_blank" rel="noopener">Product Matters<small>Interview: building a data product from zero, 2025</small><span class="go">Read ↗</span></a>
+      <a class="pill" href="https://ing.com/news/2020/07/katana-named-innovator-2019.html" target="_blank" rel="noopener">ING Newsroom<small>Katana named Global Finance Innovator 2019</small><span class="go">Read ↗</span></a>
+      <a class="pill" href="https://medium.com/wbaa/disentangling-the-bond-universe-with-katana-lens-4bd271fe97c2" target="_blank" rel="noopener">ING Advanced Analytics<small>Katana Lens at Sibos, 2019</small><span class="go">Read ↗</span></a>
+      <a class="pill" href="https://www.greekwomeninstem.com/symposia/archive/she-stems-symposium-2024-2" target="_blank" rel="noopener">Greek Women in STEM<small>She STEMs Symposium speaker page, 2024</small><span class="go">Read ↗</span></a>
+    </div>
+  </section>
+
+  <section id="about" class="about">
+    <h2>A bit more about me</h2>
+    <div class="card">
+      <p>As a kid I could hear the children cheering outside on Christmas Day and still be at my desk with a maths problem. I also loved to travel, and I assumed a life in mathematics would keep me at that desk. It did the opposite.</p>
+      <p>The work has taken me all over the world, to meet people, learn new cultures and eat the local dishes. I am not sure if it is correlation, causation or bias to action, but I still find the most rewarding and exciting part of my job is travelling from offices to boardrooms to farms, and everything in between.</p>
+      <p>After two decades of rain in the UK and the Netherlands, I came back to my country, Cyprus, and to three hundred days of sun a year. When I am not working, I go for a long run, hit the gym, read another book, and spend time with my family and friends.</p>
+      <p class="reach">If you want to reach out, <a href="https://forms.gle/REPLACE-WITH-YOUR-FORM" target="_blank" rel="noopener">this is the fastest way</a>.</p>
+    </div>
+  </section>
+
+  <footer id="contact">
+    <span>Androniki Menelaou · Nicosia, Cyprus</span>
+    <span><a href="https://www.linkedin.com/search/results/all/?keywords=Androniki%20Menelaou" target="_blank" rel="noopener">LinkedIn</a> · <a href="https://andronikimenelaou.substack.com/" target="_blank" rel="noopener">Substack</a> · <code id="email-text">hello@andronikimenelaou.com</code></span>
+  </footer>
+</div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ProfilePage",
+  "dateModified": "2026-12-01",
+  "mainEntity": {
+    "@type": "Person",
+    "name": "Androniki Menelaou",
+    "honorificPrefix": "Dr",
+    "url": "https://andronikimenelaou.com/",
+    "image": "https://andronikimenelaou.com/assets/headshot.jpg",
+    "jobTitle": "Director of AI, Data & Sciences",
+    "worksFor": { "@type": "Organization", "name": "Plantix (HELM AG)" },
+    "alumniOf": [
+      { "@type": "CollegeOrUniversity", "name": "University of Oxford" },
+      { "@type": "CollegeOrUniversity", "name": "University of Southampton" }
+    ],
+    "address": { "@type": "PostalAddress", "addressLocality": "Nicosia", "addressCountry": "CY" },
+    "description": "Androniki Menelaou is Director of AI, Data & Sciences at Plantix, part of HELM AG, where she leads the machine learning, data engineering, analytics and agronomy teams. She builds the AI and data function from zero inside traditional, regulated companies and gets it adopted, governed and generating revenue: at ING Bank across nine countries, at Apollo Agriculture in Kenya, and at Plantix. She holds a DPhil in Statistics from the University of Oxford, writes Androniki's AI Dispatch, and is based in Nicosia, Cyprus.",
+    "knowsAbout": ["AI strategy", "data strategy", "data products", "machine learning", "AI in agriculture", "AI in banking and fintech", "statistics", "digital transformation"],
+    "sameAs": ["https://www.linkedin.com/in/REPLACE-WITH-YOUR-LINKEDIN-SLUG/", "https://andronikimenelaou.substack.com/", "https://www.cornarolabs.xyz/#about-us", "https://www.crunchbase.com/person/androniki-menelaou", "https://oxford.academia.edu/AndronikiMenelaou", "https://www.researchgate.net/scientific-contributions/Androniki-Menelaou-2008945059"]
+  }
+}
+</script>
+<script>
+  (function () {
+    function wire(btnId, txtId, label) {
+      var btn = document.getElementById(btnId), txt = document.getElementById(txtId);
+      if (!btn || !txt) return;
+      btn.addEventListener('click', function () {
+        var value = txt.textContent.trim();
+        var done = function () { btn.textContent = 'Copied'; setTimeout(function () { btn.textContent = label; }, 1800); };
+        var fallback = function () { try { var r = document.createRange(); r.selectNodeContents(txt); var s = window.getSelection(); s.removeAllRanges(); s.addRange(r); } catch (e) {} };
+        if (navigator.clipboard && navigator.clipboard.writeText) { navigator.clipboard.writeText(value).then(done, fallback); } else { fallback(); }
+      });
+    }
+    wire('copy-email', 'email-text', 'Copy');
+  })();
+</script>
+
+</body>
+</html>
