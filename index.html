@@ -26,49 +26,50 @@
 <meta name="twitter:image" content="https://andronikimenelaou.com/assets/og-image.jpg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Newsreader:opsz,wght@6..72,400;6..72,500;6..72,600&display=swap">
 <style>
   /* Layout: light, airy, single 72rem column of rounded white cards on a soft gradient; photo-first hero; poster-style thumbnails for talks and posts. */
   :root {
-    --bg-a: #FFFFFF; --bg-b: #EEF6F2; --bg-c: #F3F0FA;
-    --bg: #F7FAF8;
+    --bg-a: #FAFAF7; --bg-b: #FAFAF7; --bg-c: #F4F3EE;
+    --bg: #FAFAF7;
     --card: #FFFFFF;
-    --card-2: #F3F7F5;
-    --fg: #16211C;
-    --fg-2: #4B5955;
-    --muted: #7C8A85;
-    --line: #E3EAE6;
-    --brand-a: #0F766E; --brand-b: #4D9F3C;
-    --dark: #16211C; --dark-ink: #FFFFFF;
-    --pill: #EAF4EE;
-    --shadow: 0 1px 2px rgba(22,33,28,0.04), 0 8px 24px rgba(22,33,28,0.06);
+    --card-2: #F4F3EE;
+    --fg: #16181D;
+    --fg-2: #474B53;
+    --muted: #6B6F77;
+    --line: #E6E4DD;
+    --brand-a: #0F766E; --brand-b: #0F766E;
+    --dark: #16181D; --dark-ink: #FFFFFF;
+    --pill: #EEF5F3;
+    --shadow: 0 1px 2px rgba(22,24,29,0.04), 0 6px 20px rgba(22,24,29,0.05);
     --font: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    --serif: Newsreader, "Source Serif 4", Georgia, "Times New Roman", serif;
   }
   @media (prefers-color-scheme: dark) {
     :root:not([data-theme="light"]) {
-      --bg-a: #111A16; --bg-b: #0E1A15; --bg-c: #141A22; --bg: #0F1613;
-      --card: #18221E; --card-2: #1F2B26; --fg: #F2F5F3; --fg-2: #C2CCC7; --muted: #8C9994; --line: #2A3632;
-      --brand-a: #5EEAD4; --brand-b: #A3E635; --dark: #F2F5F3; --dark-ink: #111A16; --pill: #1F2B26;
+      --bg-a: #121317; --bg-b: #121317; --bg-c: #16181D; --bg: #121317;
+      --card: #1B1D23; --card-2: #22252C; --fg: #F2F2EF; --fg-2: #C4C6CB; --muted: #9A9DA4; --line: #2C2F36;
+      --brand-a: #5EC2B4; --brand-b: #5EC2B4; --dark: #F2F2EF; --dark-ink: #121317; --pill: #1F2A29;
       --shadow: 0 1px 2px rgba(0,0,0,0.3), 0 8px 24px rgba(0,0,0,0.35);
       color-scheme: dark;
     }
   }
   :root[data-theme="dark"] {
-    --bg-a: #111A16; --bg-b: #0E1A15; --bg-c: #141A22; --bg: #0F1613;
-    --card: #18221E; --card-2: #1F2B26; --fg: #F2F5F3; --fg-2: #C2CCC7; --muted: #8C9994; --line: #2A3632;
-    --brand-a: #5EEAD4; --brand-b: #A3E635; --dark: #F2F5F3; --dark-ink: #111A16; --pill: #1F2B26;
+    --bg-a: #121317; --bg-b: #121317; --bg-c: #16181D; --bg: #121317;
+    --card: #1B1D23; --card-2: #22252C; --fg: #F2F2EF; --fg-2: #C4C6CB; --muted: #9A9DA4; --line: #2C2F36;
+    --brand-a: #5EC2B4; --brand-b: #5EC2B4; --dark: #F2F2EF; --dark-ink: #121317; --pill: #1F2A29;
     --shadow: 0 1px 2px rgba(0,0,0,0.3), 0 8px 24px rgba(0,0,0,0.35);
     color-scheme: dark;
   }
   * { box-sizing: border-box; }
-  body { margin: 0; font-family: var(--font); color: var(--fg); font-size: 16px; line-height: 1.6; background: var(--bg); background-image: linear-gradient(180deg, var(--bg-a) 0%, var(--bg-b) 40%, var(--bg-c) 100%); background-attachment: scroll; padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); padding-block: 0 3rem; -webkit-font-smoothing: antialiased; }
+  body { margin: 0; font-family: var(--font); color: var(--fg); font-size: 16px; line-height: 1.6; background: var(--bg); background-image: linear-gradient(180deg, var(--bg-a) 0%, var(--bg-b) 40%, var(--bg-c) 100%); background-attachment: scroll; padding-left: max(clamp(22px, 5.5vw, 32px), env(safe-area-inset-left, 0px)); padding-right: max(clamp(22px, 5.5vw, 32px), env(safe-area-inset-right, 0px)); padding-block: 0 3rem; -webkit-font-smoothing: antialiased; }
   a { color: inherit; }
   a:focus-visible, button:focus-visible { outline: 3px solid var(--brand-a); outline-offset: 3px; border-radius: 12px; }
   .wrap { max-width: 72rem; margin: 0 auto; }
   h1, h2, h3 { margin: 0; line-height: 1.15; letter-spacing: -0.02em; text-wrap: balance; }
-  h1 { font-size: clamp(2.6rem, 6vw, 4.4rem); font-weight: 800; letter-spacing: -0.035em; line-height: 1; }
-  .grad { background: linear-gradient(90deg, var(--brand-a), var(--brand-b)); -webkit-background-clip: text; background-clip: text; color: transparent; }
-  h2 { font-size: clamp(1.7rem, 3vw, 2.3rem); font-weight: 800; text-align: center; }
+  h1 { font-family: var(--serif); font-size: clamp(2.7rem, 6.4vw, 4.8rem); font-weight: 500; letter-spacing: -0.025em; line-height: 1.02; }
+  .grad { color: var(--fg); }
+  h2 { font-family: var(--serif); font-size: clamp(1.8rem, 3.2vw, 2.5rem); font-weight: 500; letter-spacing: -0.015em; text-align: center; }
   h3 { font-size: 1.1rem; font-weight: 700; }
   p { margin: 0; }
   .sub { text-align: center; color: var(--fg-2); max-width: 40rem; margin: 0.6rem auto 0; }
@@ -89,7 +90,8 @@
 
   /* hero */
   .hero { display: grid; grid-template-columns: minmax(0, 1.2fr) minmax(0, 0.8fr); gap: 3rem; align-items: center; padding-block: 3.5rem 2rem; }
-  .hero .tag { font-size: 1.35rem; font-weight: 600; color: var(--fg-2); margin-top: 0.6rem; }
+  .hero .tag { font-size: 1.2rem; font-weight: 600; color: var(--brand-a); margin-top: 0.7rem; letter-spacing: 0.01em; }
+  .hero .lead { font-family: var(--serif); font-size: clamp(1.3rem, 2.2vw, 1.6rem); line-height: 1.3; color: var(--fg); margin: 1rem 0 0; max-width: 34rem; }
   .hero .bio { margin-top: 1.2rem; max-width: 36rem; color: var(--fg-2); font-size: 1.02rem; }
   .hero .ctas { display: grid; gap: 0.7rem; margin-top: 1.6rem; max-width: 30rem; }
   .hero .ctas .row { display: grid; grid-template-columns: 1fr 1fr; gap: 0.7rem; }
@@ -98,7 +100,7 @@
   .photo .chip { position: absolute; left: 14px; bottom: 14px; background: var(--card); color: var(--fg); padding: 0.4rem 0.7rem; border-radius: 999px; font-size: 0.8rem; font-weight: 600; box-shadow: var(--shadow); }
 
   /* cards */
-  .card { background: var(--card); border: 1px solid var(--line); border-radius: 16px; box-shadow: var(--shadow); padding: 1.25rem 1.4rem; min-width: 0; }
+  .card { background: var(--card); border: 1px solid var(--line); border-radius: 14px; box-shadow: var(--shadow); padding: 1.35rem 1.5rem; min-width: 0; }
   .stack { display: grid; gap: 0.8rem; margin-top: 1.8rem; }
   .exp { display: flex; justify-content: space-between; gap: 1rem; align-items: flex-start; flex-wrap: wrap; }
   .exp .l { display: grid; gap: 0.2rem; min-width: 0; flex: 1 1 24rem; }
@@ -139,7 +141,7 @@
   .stages small { color: var(--muted); }
 
   .work .card { display: grid; gap: 0.5rem; }
-  .work .ic { width: 42px; height: 42px; border-radius: 12px; background: linear-gradient(135deg, var(--brand-a), var(--brand-b)); display: grid; place-items: center; color: #fff; font-weight: 800; font-size: 1rem; }
+  .work .ic { width: 42px; height: 42px; border-radius: 12px; background: var(--brand-a); display: grid; place-items: center; color: #fff; font-weight: 800; font-size: 1rem; }
   .work p { color: var(--fg-2); font-size: 0.94rem; }
   .center { display: flex; justify-content: center; gap: 0.8rem; flex-wrap: wrap; margin-top: 1.6rem; }
 
@@ -219,6 +221,7 @@
     <div>
       <h1><span class="grad">Androniki Menelaou</span></h1>
       <p class="tag">#FindThePatterns</p>
+      <p class="lead">I help companies that price risk (banks, insurers, lenders and agri-finance) turn AI and data into decisions people trust and products people use.</p>
       <p class="bio">A trained statistician, with two decades of building data and AI in human genetics research, banking and fintech, and agriculture. I sit where data, product and the business meet, find the patterns that connect the data to the business opportunity, and turn them into decisions and revenue. Data gives you the gift and the permission to enter the worlds of various domains. I took that permission every time. Big fan of the triangle of business impact, product and data. I advise boards and leadership teams on AI and data. Currently riding the AI wave, with both hands on the board.</p>
       <div class="ctas">
         <a class="btn primary" href="https://www.linkedin.com/in/androniki-menelaou-7994aa60" target="_blank" rel="noopener">
